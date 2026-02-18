@@ -1,0 +1,13 @@
+{
+    "builds": [{
+        "src": "INVENTORY_2/wsgi.py",
+        "use": "@vercel/python",
+        "config": {"maxLamdaSize": "15mb", "runtime": "python3.13"}
+    }],
+    "routes": [
+        {
+            "src": "/.(.*)",
+            "dest": "INVENTORY_2/wsgi.py"
+        }
+    ]
+}
